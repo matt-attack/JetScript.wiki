@@ -1,3 +1,3 @@
 [[Home|Home]]   
-[[Syntax|Syntax]]  
+#[[Syntax|Syntax]]
 * [[Functions|Functions]]
